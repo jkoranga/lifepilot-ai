@@ -3,6 +3,7 @@ import { AuthProvider, useAuth } from './contexts/AuthContext';
 import { AppDataProvider } from './contexts/AppDataContext';
 import LoginScreen from './components/auth/LoginScreen';
 import { Sidebar, MobileNav } from './components/shared/Navigation';
+import InstallPrompt from './components/shared/InstallPrompt';
 import Dashboard from './components/dashboard/Dashboard';
 import RemindersPage from './components/reminders/RemindersPage';
 import MaintenancePage from './components/maintenance/MaintenancePage';
@@ -64,6 +65,7 @@ export default function App() {
   return (
     <AuthProvider>
       <Gate />
+      <InstallPrompt />
     </AuthProvider>
   );
 }
